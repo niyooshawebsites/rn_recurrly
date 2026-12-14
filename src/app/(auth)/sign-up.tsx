@@ -7,6 +7,9 @@ const SignUp = () => {
       <Link href="/(auth)/sign-in">
         <Text>Login</Text>
       </Link>
+        <Link href="/">
+            <Text>Home</Text>
+        </Link>
     </View>
   );
 };

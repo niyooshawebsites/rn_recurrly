@@ -1,60 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AirWorkflowSchedules">{}</component>
   <component name="AutoImportSettings">
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="4283fe26-4b89-4b31-b30d-d6988fecf6f6" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/global.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/global.d.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/metro.config.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/nativewind-env.d.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/postcss.config.mjs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/(auth)/_layout.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/(auth)/sign-in.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/(tabs)/Insights.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/(tabs)/index.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/(tabs)/settings.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/(tabs)/subscriptions.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/(tabs)/subscriptions/[id].tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.vscode/settings.json" beforeDir="false" afterPath="$PROJECT_DIR$/.vscode/settings.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/images/expo-badge-white.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/images/expo-badge.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/images/expo-logo.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/images/logo-glow.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/images/react-logo.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/images/react-logo@2x.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/images/react-logo@3x.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/images/tabIcons/explore.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/images/tabIcons/explore@2x.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/images/tabIcons/explore@3x.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/images/tabIcons/home.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/images/tabIcons/home@2x.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/images/tabIcons/home@3x.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/images/tutorial-web.png" beforeDir="false" />
+    <list default="true" id="4283fe26-4b89-4b31-b30d-d6988fecf6f6" name="Changes" comment="Learning React native 1">
+      <change afterPath="$PROJECT_DIR$/constants/data.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/constants/icons.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/constants/theme.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/image.d.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/(tabs)/_layout.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/type.d.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/package-lock.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/reset-project.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/_layout.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/_layout.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/explore.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/index.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/components/animated-icon.module.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/components/animated-icon.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/components/animated-icon.web.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/components/app-tabs.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/components/app-tabs.web.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/components/external-link.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/components/hint-row.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/components/themed-text.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/components/themed-view.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/components/ui/collapsible.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/components/web-badge.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/constants/theme.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/global.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/hooks/use-color-scheme.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/hooks/use-color-scheme.web.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/hooks/use-theme.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/(auth)/sign-in.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/(auth)/sign-in.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/(auth)/sign-up.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/(auth)/sign-up.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/(tabs)/Insights.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/(tabs)/insights.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/(tabs)/index.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/(tabs)/index.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/(tabs)/settings.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/(tabs)/settings.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/(tabs)/subscriptions.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/(tabs)/subscriptions.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/(tabs)/subscriptions/[id].tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/subscriptions/[id].tsx" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/tsconfig.json" beforeDir="false" afterPath="$PROJECT_DIR$/tsconfig.json" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -73,69 +40,75 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/niyooshawebsites/rn_recurrly.git",
-    "accountId": "0db24348-932b-4b96-96e7-e99c76625d6f"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;niyooshawebsites&quot;
   }
-}]]></component>
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/niyooshawebsites/rn_recurrly.git&quot;,
+    &quot;accountId&quot;: &quot;0db24348-932b-4b96-96e7-e99c76625d6f&quot;
+  }
+}</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000146372090597" />
-      <entry key="MS500" value="1.1108249550861466" />
-      <entry key="S2" value="1.8061694211343275" />
-      <entry key="S5" value="2.4318175674210796" />
-      <entry key="S10" value="3.0438388806284014" />
-      <entry key="S30" value="5.203168502921876" />
-      <entry key="S60" value="8.368432993072854" />
-      <entry key="M2" value="14.035035380643162" />
-      <entry key="M5" value="28.800819822927647" />
-      <entry key="M10" value="44.688413104844365" />
-      <entry key="M15" value="55.31964443949063" />
-      <entry key="M30" value="77.85089307902973" />
-      <entry key="H1" value="105.3689355990075" />
-      <entry key="H2" value="130.35256102474713" />
-      <entry key="H4" value="147.81970924641632" />
-      <entry key="D1" value="165.9183580037592" />
-      <entry key="W1" value="169.40661940503892" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000000000000007" />
+      <entry key="S5" value="1.0000012411296921" />
+      <entry key="S10" value="1.0018724346570695" />
+      <entry key="S30" value="1.3869224636904263" />
+      <entry key="S60" value="2.8558214830248785" />
+      <entry key="M2" value="5.898474446042659" />
+      <entry key="M5" value="15.034469864746068" />
+      <entry key="M10" value="33.81331582675544" />
+      <entry key="M15" value="53.65789796506073" />
+      <entry key="M30" value="107.06201903243671" />
+      <entry key="H1" value="184.5589218332844" />
+      <entry key="H2" value="274.4824050422665" />
+      <entry key="H4" value="353.7117013522372" />
+      <entry key="D1" value="453.6421076344534" />
+      <entry key="W1" value="475.2452613242929" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="2.0298027124141624E-37" />
-      <entry key="MS500" value="4.586598979581502E-8" />
-      <entry key="S2" value="0.014784768251325337" />
-      <entry key="S5" value="0.22210929987904926" />
-      <entry key="S10" value="0.7224350486816401" />
-      <entry key="S30" value="2.0864872211693677" />
-      <entry key="S60" value="2.8930512111924602" />
-      <entry key="M2" value="3.6931040376809245" />
-      <entry key="M5" value="5.1343693290279475" />
-      <entry key="M10" value="6.3707943042311586" />
-      <entry key="M15" value="7.204910506575243" />
-      <entry key="M30" value="9.449983667350708" />
-      <entry key="H1" value="12.998942972963766" />
-      <entry key="H2" value="16.66779939288435" />
-      <entry key="H4" value="19.395135069573506" />
-      <entry key="D1" value="22.326339116531496" />
-      <entry key="W1" value="22.90179833427375" />
+      <entry key="MS100" value="6.48168946880754E-273" />
+      <entry key="MS500" value="3.65037636717542E-55" />
+      <entry key="S2" value="2.4580143386506967E-14" />
+      <entry key="S5" value="3.6006690765947E-6" />
+      <entry key="S10" value="0.0019324143036335176" />
+      <entry key="S30" value="0.15780611005342882" />
+      <entry key="S60" value="0.5921018605843346" />
+      <entry key="M2" value="1.7840246916978955" />
+      <entry key="M5" value="7.525556343751446" />
+      <entry key="M10" value="16.05345605388938" />
+      <entry key="M15" value="22.285839365746327" />
+      <entry key="M30" value="34.600688947186775" />
+      <entry key="H1" value="48.462588692562264" />
+      <entry key="H2" value="62.57033464759075" />
+      <entry key="H4" value="74.45076202817486" />
+      <entry key="D1" value="89.24944868670687" />
+      <entry key="W1" value="92.44454757837963" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.46010129769629976" />
-      <entry key="MS500" value="0.9505693323258629" />
-      <entry key="S2" value="1.605485525697541" />
-      <entry key="S5" value="2.3772560046444506" />
-      <entry key="S10" value="3.4943255651073346" />
-      <entry key="S30" value="7.0750699696830415" />
-      <entry key="S60" value="11.087268123673763" />
-      <entry key="M2" value="17.57805052814194" />
-      <entry key="M5" value="33.808727174937566" />
-      <entry key="M10" value="50.96076470969773" />
-      <entry key="M15" value="62.44301555955601" />
-      <entry key="M30" value="87.24253056057832" />
-      <entry key="H1" value="118.32698626161022" />
-      <entry key="H2" value="146.9941919626616" />
-      <entry key="H4" value="167.19967139128417" />
-      <entry key="D1" value="188.24179709447193" />
-      <entry key="W1" value="192.3079930725346" />
+      <entry key="MS100" value="1.1013560541039289E-10" />
+      <entry key="MS500" value="0.010194960528819982" />
+      <entry key="S2" value="0.3177579223264273" />
+      <entry key="S5" value="0.6321805139561743" />
+      <entry key="S10" value="0.7985422615533483" />
+      <entry key="S30" value="1.4565016463809954" />
+      <entry key="S60" value="3.3727441678527" />
+      <entry key="M2" value="7.596325603600326" />
+      <entry key="M5" value="22.445867995413423" />
+      <entry key="M10" value="49.74785449103017" />
+      <entry key="M15" value="75.82869424616358" />
+      <entry key="M30" value="141.56279507287496" />
+      <entry key="H1" value="232.94324998080677" />
+      <entry key="H2" value="336.99718441398716" />
+      <entry key="H4" value="428.12721998568617" />
+      <entry key="D1" value="542.8840601434019" />
+      <entry key="W1" value="567.6886869224819" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -153,26 +126,26 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "ReactCreateComponentLastSelected": "arrowFunctionComponent",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "main",
-    "javascript.preferred.runtime.type.id": "node",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "editor.preferences.tabs",
-    "ts.external.directory.path": "/home/chaman/WebstormProjects/rn_recurrly/node_modules/typescript/lib"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;ReactCreateComponentLastSelected&quot;: &quot;arrowFunctionComponent&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;editor.preferences.tabs&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;/home/chaman/WebstormProjects/rn_recurrly/node_modules/typescript/lib&quot;
   }
-}]]></component>
+}</component>
   <component name="ReactDesignerToolWindowState">
     <option name="myId2Visible">
       <map>
@@ -184,6 +157,7 @@
   </component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/src/app" />
       <recent name="$PROJECT_DIR$/src/app/(tabs)" />
     </key>
   </component>
@@ -203,8 +177,27 @@
       <updated>1797143117545</updated>
       <workItem from="1797143124773" duration="380000" />
       <workItem from="1797222625459" duration="581000" />
-      <workItem from="1797223552324" duration="5540000" />
+      <workItem from="1797223552324" duration="10359000" />
+      <workItem from="1797250877539" duration="587000" />
+      <workItem from="1797252814613" duration="3922000" />
     </task>
+    <task id="LOCAL-00001" summary="Learning React native">
+      <option name="closed" value="true" />
+      <created>1797231033866</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1797231033866</updated>
+    </task>
+    <task id="LOCAL-00002" summary="Learning React native 1">
+      <option name="closed" value="true" />
+      <created>1797231080046</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1797231080046</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -220,5 +213,11 @@
         </entry>
       </map>
     </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="first commit" />
+    <MESSAGE value="Learning React native" />
+    <MESSAGE value="Learning React native 1" />
+    <option name="LAST_COMMIT_MESSAGE" value="Learning React native 1" />
   </component>
 </project>
