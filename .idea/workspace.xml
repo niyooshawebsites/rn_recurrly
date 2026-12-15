@@ -5,7 +5,14 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="4283fe26-4b89-4b31-b30d-d6988fecf6f6" name="Changes" comment="Working on the bottom tab bar" />
+    <list default="true" id="4283fe26-4b89-4b31-b30d-d6988fecf6f6" name="Changes" comment="Working on the bottom tab bar">
+      <change afterPath="$PROJECT_DIR$/src/app/onboarding.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app.json" beforeDir="false" afterPath="$PROJECT_DIR$/app.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/global.css" beforeDir="false" afterPath="$PROJECT_DIR$/global.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/(tabs)/index.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/(tabs)/index.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/_layout.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/_layout.tsx" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -36,61 +43,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0017121205497206" />
-      <entry key="MS500" value="1.2848677503044794" />
-      <entry key="S2" value="2.599461429522136" />
-      <entry key="S5" value="4.812319241885412" />
-      <entry key="S10" value="6.438198409747301" />
-      <entry key="S30" value="8.011073145024849" />
-      <entry key="S60" value="8.486726598683514" />
-      <entry key="M2" value="8.816275689015608" />
-      <entry key="M5" value="11.561274979548243" />
-      <entry key="M10" value="23.189017503557185" />
-      <entry key="M15" value="39.11492778930103" />
-      <entry key="M30" value="89.23599445792165" />
-      <entry key="H1" value="168.78127745867442" />
-      <entry key="H2" value="264.3962151259038" />
-      <entry key="H4" value="350.19318771673386" />
-      <entry key="D1" value="459.92601868199284" />
-      <entry key="W1" value="483.83772671729974" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000132695338777" />
+      <entry key="S2" value="1.0698684202589168" />
+      <entry key="S5" value="1.5759221342294634" />
+      <entry key="S10" value="2.4068026994060085" />
+      <entry key="S30" value="3.7745681780220157" />
+      <entry key="S60" value="4.428235733996664" />
+      <entry key="M2" value="5.7649835684721635" />
+      <entry key="M5" value="12.12268946054216" />
+      <entry key="M10" value="26.39567058284716" />
+      <entry key="M15" value="41.95989102461543" />
+      <entry key="M30" value="90.64478182208948" />
+      <entry key="H1" value="176.3352375121414" />
+      <entry key="H2" value="288.1512163445932" />
+      <entry key="H4" value="393.92335977827923" />
+      <entry key="D1" value="535.00448182359" />
+      <entry key="W1" value="566.493572548228" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="5.465555197014546E-127" />
-      <entry key="S5" value="3.127542053141214E-51" />
-      <entry key="S10" value="5.695216235453078E-26" />
-      <entry key="S30" value="4.87446705388614E-9" />
-      <entry key="S60" value="1.0406341844442848E-4" />
-      <entry key="M2" value="0.02365111893934408" />
-      <entry key="M5" value="1.3351158266971237" />
-      <entry key="M10" value="6.761743772976695" />
-      <entry key="M15" value="12.52244424376036" />
-      <entry key="M30" value="25.936704953847784" />
-      <entry key="H1" value="41.95866256090482" />
-      <entry key="H2" value="58.220508142077676" />
-      <entry key="H4" value="71.81627979546292" />
-      <entry key="D1" value="88.71515892493882" />
-      <entry key="W1" value="92.36528439306412" />
+      <entry key="MS500" value="3.93819276447926E-229" />
+      <entry key="S2" value="7.92198965497155E-58" />
+      <entry key="S5" value="1.4669287836458456E-23" />
+      <entry key="S10" value="4.419769976356427E-12" />
+      <entry key="S30" value="2.8816633365244884E-4" />
+      <entry key="S60" value="0.02889944720436473" />
+      <entry key="M2" value="0.31282328698378553" />
+      <entry key="M5" value="1.7361040251837638" />
+      <entry key="M10" value="4.70584657647511" />
+      <entry key="M15" value="8.387880804507502" />
+      <entry key="M30" value="20.442166686107843" />
+      <entry key="H1" value="39.22567850220947" />
+      <entry key="H2" value="60.36668486617405" />
+      <entry key="H4" value="78.69679511001402" />
+      <entry key="D1" value="102.00778805691907" />
+      <entry key="W1" value="107.11038022961749" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9477000225369002" />
-      <entry key="MS500" value="1.2714610228442031" />
-      <entry key="S2" value="2.592411927569975" />
-      <entry key="S5" value="4.80640018513378" />
-      <entry key="S10" value="6.433986566848046" />
-      <entry key="S30" value="8.009245236814564" />
-      <entry key="S60" value="8.485837869483445" />
-      <entry key="M2" value="8.838277074945362" />
-      <entry key="M5" value="12.875930609167334" />
-      <entry key="M10" value="29.900568682592084" />
-      <entry key="M15" value="51.572659410362576" />
-      <entry key="M30" value="115.09776965520362" />
-      <entry key="H1" value="210.6721649376943" />
-      <entry key="H2" value="322.5650213834025" />
-      <entry key="H4" value="421.9754668458793" />
-      <entry key="D1" value="548.6337255748537" />
-      <entry key="W1" value="576.2018899878816" />
+      <entry key="MS100" value="4.253240486496276E-20" />
+      <entry key="MS500" value="1.4048542905985279E-4" />
+      <entry key="S2" value="0.1610562560694004" />
+      <entry key="S5" value="0.875338534161033" />
+      <entry key="S10" value="1.879441359746359" />
+      <entry key="S30" value="3.5146686645959635" />
+      <entry key="S60" value="4.308146545384897" />
+      <entry key="M2" value="5.984610827787796" />
+      <entry key="M5" value="13.786686757435454" />
+      <entry key="M10" value="31.029573858695432" />
+      <entry key="M15" value="50.274351418231205" />
+      <entry key="M30" value="111.01084656391822" />
+      <entry key="H1" value="215.48974110382707" />
+      <entry key="H2" value="348.46120398682257" />
+      <entry key="H4" value="472.5817347794843" />
+      <entry key="D1" value="637.0035824451776" />
+      <entry key="W1" value="673.6026378526866" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -161,7 +168,9 @@
       <workItem from="1797222625459" duration="581000" />
       <workItem from="1797223552324" duration="10359000" />
       <workItem from="1797250877539" duration="587000" />
-      <workItem from="1797252814613" duration="4673000" />
+      <workItem from="1797252814613" duration="4806000" />
+      <workItem from="1797312764118" duration="3209000" />
+      <workItem from="1797316047361" duration="749000" />
     </task>
     <task id="LOCAL-00001" summary="Learning React native">
       <option name="closed" value="true" />
@@ -187,7 +196,15 @@
       <option name="project" value="LOCAL" />
       <updated>1797260734282</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="Working on the bottom tab bar">
+      <option name="closed" value="true" />
+      <created>1797260819432</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1797260819432</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
